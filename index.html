@@ -10,7 +10,7 @@
 
   <script>
     // ==========================================
-    // LOCKED CONFIG (New Hooks Link + Preview.png)
+    // LOCKED CONFIG (Hooks Link + banner.png + Preview.png)
     // ==========================================
     const SITE_CONFIG = {
       checkoutUrl: "https://superprofile.bio/vp/Hooks?checkout=true",
@@ -18,7 +18,7 @@
       salePriceText: "₹99",
       mrpPriceText: "₹699",
       numericAmount: 99,
-      heroBannerUrl: "banner.PNG",
+      heroBannerUrl: "banner.png",
       previewUrl: "Preview.png",
       pixelIds: [
         "2359502918180205",
@@ -284,7 +284,6 @@
       line-height: 1.25;
     }
 
-    /* Live Countdown Timer Strip */
     .timer-strip {
       display: flex;
       align-items: center;
@@ -880,7 +879,7 @@
         <div class="banner-frame">
           <img
             id="heroImg"
-            src="banner.PNG"
+            src="banner.png"
             alt="Indian 2026 Video Collection Banner"
             onerror="this.style.display='none'; document.getElementById('bannerFallback').classList.add('show');"
           />
@@ -958,7 +957,7 @@
           class="preview-img"
           src="Preview.png"
           alt="Bundle Preview"
-          onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='Preview.PNG';}else{document.getElementById('previewSection').style.display='none';}"
+          onerror="document.getElementById('previewSection').style.display='none';"
         />
       </div>
 
