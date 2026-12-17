@@ -10,7 +10,7 @@
 
   <script>
     // ==========================================
-    // LOCKED CONFIG (New Hooks Link + Preview.PNG)
+    // LOCKED CONFIG (New Hooks Link + Preview.png)
     // ==========================================
     const SITE_CONFIG = {
       checkoutUrl: "https://superprofile.bio/vp/Hooks?checkout=true",
@@ -19,7 +19,7 @@
       mrpPriceText: "₹699",
       numericAmount: 99,
       heroBannerUrl: "banner.PNG",
-      previewUrl: "Preview.PNG",
+      previewUrl: "Preview.png",
       pixelIds: [
         "2359502918180205",
         "1921547002553870",
@@ -956,9 +956,9 @@
         <img
           id="previewImg"
           class="preview-img"
-          src="Preview.PNG"
+          src="Preview.png"
           alt="Bundle Preview"
-          onerror="document.getElementById('previewSection').style.display='none';"
+          onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='Preview.PNG';}else{document.getElementById('previewSection').style.display='none';}"
         />
       </div>
 
